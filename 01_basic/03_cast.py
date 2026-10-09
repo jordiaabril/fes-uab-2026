@@ -12,7 +12,7 @@ import subprocess
 clear_command = ["cmd", "/c", "cls"] if os.name == "nt" else ["clear"]
 subprocess.run(clear_command, check=False)  # Neteja la consola per facilitar la visualització
 
-print("Conversión de tipos")
+print("Conversion de tipos")
 
 # Convertir una cadena que contiene un número a un entero y sumarlo con otro entero
 # print("100" + 2)  # Esto generaría un TypeError porque no se pueden sumar un entero con una cadena
@@ -46,6 +46,7 @@ print(bool("Software"))
 print(bool(""))
 
 # Redondear un número decimal
+<<<<<<< HEAD
 print(round(2.51))  # Redondea 2.51 al entero más cercano. Resultado: 3
 print(round(2.5))
 print(round(2.49))
@@ -53,3 +54,9 @@ print(round(2.49))
 # Este genera un error y se comenta para evitar conflicto en la ejecución
 # print(int("Hola mundo"))  # ❌ Esto generaría un ValueError porque "Hola mundo" no es un número
 print("hello wordl")
+=======
+# print(round(2.51))  # Redondea 2.51 al entero más cercano. Resultado: 3
+
+# Este genera un error y se comenta para evitar conflicto en la ejecución
+print(int("Hola mundo"))  # ❌ Esto generaría un ValueError porque "Hola mundo" no es un número
+>>>>>>> 9d6dba615cd885516e85d8f5d74b2b7481249dae
