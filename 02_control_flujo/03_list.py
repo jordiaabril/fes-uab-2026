@@ -117,7 +117,6 @@ print(sandwich[:])
 # Crea una nueva lista que contenga los elementos de la lista original duplicados.
 # Ejemplo: [1, 2, 3] -> [1, 2, 3, 1, 2, 3]
 
-
 lista = [1, 2, 3]
 lista_dulpicada = lista + lista
 print([lista_dulpicada[:]])
@@ -129,10 +128,14 @@ print([lista_dulpicada[:]])
 llista = [1, 2, 3, 4, 5]
 centre = llista[len(llista) // 2]
 print("la teva llista és: ", llista)
-print(centre)
+print("El nombre del centre es: ", centre)
 
 
 # Ejercicio 6: Reversa parcial
 # Dada una lista, invierte solo la primera mitad de la lista (utilizando slicing y concatenación).
 # Ejemplo: lista = [1, 2, 3, 4, 5, 6] -> Resultado: [3, 2, 1, 4, 5, 6]
 
+lista = [1, 2, 3, 4, 5, 6]
+medio = len(lista) // 2
+lista_inv = lista[0:medio][::-1] + lista[medio:]
+print(lista_inv[:])
