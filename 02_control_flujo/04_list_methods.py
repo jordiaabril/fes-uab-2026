@@ -84,6 +84,12 @@ print('🐹' in animals) # -> False
 # Añade el número 6 al final usando append().
 # Inserta el número 10 en la posición 2 usando insert().
 # Modifica el primer elemento de la lista para que sea 0.
+lista1 = [1, 2, 3, 4, 5]
+lista1.append(6) 
+lista1.insert(2, 10)
+lista1.insert(0, 0)
+print(lista1)
+
 
 # Ejercicio 2: Combinar y limpiar listas
 # Crea dos listas:
