@@ -32,7 +32,7 @@ print(("s'han fet un total de %d sumes", contador))
 # 5! = 5 x 4 x 3 x 2 x 1 = 120.
 nombre = int(input("Introdueix un nombre enter positiu: "))
 factorial = 1
-while factorial <= nombre:
+while factorial >= nombre:
     nombre = nombre * factorial
     factorial = factorial + 1
 print(nombre)
@@ -42,20 +42,42 @@ print(nombre)
 # La contrasenya ha de tenir almenys 8 caràcters.
 # Fes servir un bucle while per continuar demanant la contrasenya fins que compleixi els requisits.
 # Si la contrasenya és vàlida, imprimeix "Contrasenya vàlida".
+contraseña = str(input("introduce una contraseña de al menos 8 caracteres: \n"))
+while len(contraseña) < 8: 
+    input("contraseña inválida, tu contraseña es demasiado corta, como tu pixa\nvuelve a introducir una nueva contraseña: ")
+print(f"contraseña válida, tu contraseña: {contraseña} mide más que tu pito en cm :) ")
 
 # Exercici 5: Taula de multiplicar
 # Demana a l'usuari que introdueixi un número.
 # Imprimeix la taula de multiplicar d'aquest número (de l'1 al 10) fent servir un bucle while.
+numero1 = int(input("introduce un numero entero qualquiera: "))
+multiplicar = 1
+while multiplicar <= 10:
+    numero = numero1 * multiplicar
+    multiplicar = multiplicar+1
+    print(numero)
+print(f"la taula del {numero1}")
 
 # Exercici 6: Números primers fins a N
 # Demana a l'usuari que introdueixi un número enter positiu N.
 # Imprimeix tots els números primers menors o iguals que N fent servir un bucle while.
 # Un número és primer si només és divisible per 1 i per ell mateix.
+N = int(input("introduc un nombre entero: "))
+while N >=1:
+    if N % N ==0 and N % 1 == 0:
+        print(N)
+    else:
+        N=N-1
+
 
 # Exercici 7: Suma fins al zero
 # Demana a l'usuari que introdueixi números enters.
 # Ves sumant els números introduïts fins que l'usuari introdueixi el 0.
 # Al final, imprimeix la suma total. El 0 només serveix per acabar i no s'ha de sumar.
+suma = 0
+while num != 0:
+    num = input("Introdueix un nombre enter: \n")
+    suma = suma + num
 
 # Exercici 8: Comptar les xifres d'un número
 # Demana a l'usuari que introdueixi un número enter positiu.
