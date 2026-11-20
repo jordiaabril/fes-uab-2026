@@ -62,12 +62,6 @@ print(f"la taula del {numero1}")
 # Demana a l'usuari que introdueixi un número enter positiu N.
 # Imprimeix tots els números primers menors o iguals que N fent servir un bucle while.
 # Un número és primer si només és divisible per 1 i per ell mateix.
-N = int(input("introduc un nombre entero: "))
-while N >=1:
-    if N % N ==0 and N % 1 == 0:
-        print(N)
-    else:
-        N=N-1
 
 
 # Exercici 7: Suma fins al zero
@@ -75,14 +69,18 @@ while N >=1:
 # Ves sumant els números introduïts fins que l'usuari introdueixi el 0.
 # Al final, imprimeix la suma total. El 0 només serveix per acabar i no s'ha de sumar.
 suma = 0
+num = None
 while num != 0:
-    num = input("Introdueix un nombre enter: \n")
+    num = int(input("Introdueix un nombre enter: \n"))
     suma = suma + num
+print(f"la suma total es: {suma}")
 
 # Exercici 8: Comptar les xifres d'un número
 # Demana a l'usuari que introdueixi un número enter positiu.
 # Comptabilitza quantes xifres té fent servir un bucle while.
 # Finalment, imprimeix el nombre de xifres.
+nom = int(input("Introdueix un nombre"))
+
 
 # Exercici 9: Seqüència de Fibonacci
 # Demana a l'usuari quants termes de la seqüència de Fibonacci vol veure.
