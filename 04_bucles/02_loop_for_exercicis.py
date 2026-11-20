@@ -4,6 +4,9 @@
 
 # Exercici 1: Imprimir números parells
 # Imprimeix tots els números parells del 2 al 20 (inclosos) fent servir un bucle for.
+for i in range (1, 21):
+    if i % 2 == 0:
+        print(i)
 
 # Exercici 2: Calcular la mitjana d'una llista
 # Donada la llista de números següent:
